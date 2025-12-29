@@ -1,0 +1,43 @@
+.event-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: linear-gradient(135deg, #fc8181 0%, #f6ad55 100%);
+  color: white;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(252, 129, 129, 0.3);
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.event-icon {
+  font-size: 1.5rem;
+}
+
+.event-content {
+  flex: 1;
+}
+
+.event-message {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem 0;
+}
+
+.event-time {
+  font-size: 0.85rem;
+  opacity: 0.9;
+  margin: 0;
+}
+

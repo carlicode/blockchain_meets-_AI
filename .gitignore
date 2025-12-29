@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.env
+.env.local
+
+# AWS
+.aws-sam/
+*.zip
+*_accessKeys.csv
+blockchain-ai-dev_accessKeys.csv
+
+# Node / React
+node_modules/
+build/
+dist/
+.DS_Store
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Local data
+local_data/
+*.db
+
+# Presentation (generated files)
+presentation/*.html
+presentation/*.pdf
+presentation/*.pptx
+presentation/_freeze/
+presentation/.quarto/
+
+# Media files (keep source, ignore if too large)
+# Uncomment if you don't want to track audio files:
+# *.mp3
+# *.wav
+# *.ogg
+
